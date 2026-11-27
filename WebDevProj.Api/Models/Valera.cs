@@ -15,6 +15,7 @@
         public const int MinFatigue = 0;
 
         private int _health = MaxHealth;
+        public string Name { get; set; } = "Безымянный";
 
         public int Health
         {

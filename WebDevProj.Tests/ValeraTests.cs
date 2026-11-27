@@ -189,7 +189,7 @@ public class ValeraTests
     {
         var valera = new Valera { Alcohol = startAlcohol, Money = 10 };
 
-        valera.SignInSubway();
+        valera.SingInSubway();
 
         Assert.Equal(expectedMoney, valera.Money);
     }
@@ -199,7 +199,7 @@ public class ValeraTests
     {
         var valera = new Valera { Cheer = 5, Fatigue = 0 };
 
-        valera.SignInSubway();
+        valera.SingInSubway();
 
         Assert.Equal(6, valera.Cheer);
         Assert.Equal(20, valera.Fatigue);
