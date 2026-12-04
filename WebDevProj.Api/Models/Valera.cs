@@ -2,6 +2,9 @@
 {
     public class Valera
     {
+        public int UserId { get; set; }
+
+        public User? User { get; set; }
         //primary key
         public int Id { get; set; }
         //Properties

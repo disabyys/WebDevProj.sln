@@ -18,6 +18,14 @@ public class ValeraService : IValeraService
         return await _context.Valeras.ToListAsync();
     }
 
+    public async Task<IEnumerable<Valera>> GetByUserIdAsync(int userId)
+    {
+        return await _context.Valeras
+            .AsNoTracking()
+            .Where(v => v.UserId == userId)
+            .ToListAsync();
+    }
+
     public async Task<Valera?> GetByIdAsync(int id)
     {
         return await _context.Valeras.FindAsync(id);
